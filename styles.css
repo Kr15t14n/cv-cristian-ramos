@@ -45,7 +45,7 @@ h2::before{content:"# ";color:var(--kw)}
 .id img{width:140px;height:140px;border-radius:14px;border:none;box-shadow:none;outline:none}
 h1{font-size:clamp(1.8rem,4.6vw,3.4rem);font-weight:800;letter-spacing:-.04em}
 .role{color:var(--muted);margin-top:.6rem}
-.caret{display:inline-block;width:.55ch;height:1em;background:var(--ok);margin-left:.15em;vertical-align:-.1em;animation:blink 1s steps(1) infinite}
+.caret{display:inline-block;width:.1ch;height:1em;background:var(--num);margin-left:.14em;vertical-align:-.1em;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 pre{font:inherit;white-space:pre-wrap;margin:1.8rem 0 1.4rem;overflow-wrap:anywhere}
 pre code{font:inherit}
