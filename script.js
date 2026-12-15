@@ -161,5 +161,4 @@
     opened.forEach(d => d.open = true);
   });
   addEventListener('afterprint', () => opened.forEach(d => d.open = false));
-  $('#imprimir').addEventListener('click', () => window.print());
 })();
